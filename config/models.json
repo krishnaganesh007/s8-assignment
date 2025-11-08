@@ -1,0 +1,44 @@
+{
+  "defaults": {
+    "text_generation": "gemma3:1b",
+    "embedding": "nomic"
+  },
+  "models": {
+    "gemini": {
+      "type": "gemini",
+      "model": "gemini-2.5-flash",
+      "embedding_model": "models/embedding-001",
+      "api_key_env": "GEMINI_API_KEY"
+    },
+    "phi4": {
+      "type": "ollama",
+      "model": "phi4",
+      "embedding_model": "phi4",
+      "url": {
+        "generate": "http://localhost:11434/api/generate",
+        "embed": "http://localhost:11434/api/embeddings"
+      }
+    },
+    "gemma3:1b": {
+      "type": "ollama",
+      "model": "gemma3:1b",
+      "embedding_model": "gemma3:1b",
+      "url": {
+        "generate": "http://localhost:11434/api/generate",
+        "embed": "http://localhost:11434/api/embeddings"
+      }
+    },
+    "nomic": {
+      "type": "huggingface",
+      "model": "nomic-embed-text:v1.5",
+      "embedding_dimension": 768,
+      "url": {
+        "embed": "http://localhost:11434/api/embeddings"
+      }
+    }
+  }
+}
+
+
+
+
