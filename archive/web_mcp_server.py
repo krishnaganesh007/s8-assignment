@@ -93,3 +93,7 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+
+# How to run the code in terminal:
+# python web_mcp_server.py "Current Point Standings of F1 Racers" --max 5 --extract 1
